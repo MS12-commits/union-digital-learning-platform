@@ -1,0 +1,2 @@
+ollama==0.32.13
+streamlit==1.61.1
